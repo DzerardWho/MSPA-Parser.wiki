@@ -2,6 +2,22 @@
 
 Strona ta ma za zadanie zademonstrowanie tagów oraz ich wykorzystania.
 
+[Formatowanie w MSPA-Parser](#formatowanie-w-mspa-parser)
+ * [Podstawy](#podstawy)
+ * [Parametry](#parametry)
+   + [img](#img-lt-link-gt-)
+   + [url](#url-lt-link-gt-)
+   + [id](#id-tekst-)
+   + [style](#style-w-asno-ci-css-)
+   + [quirk](#quirk-nazwa-lub-index-)
+   + [Klasy](#klasy)
+   + [Makra](#makra)
+   + [html](#html)
+   + [To jest przykładowy tekst w htmlu](#to-jest-przyk-adowy-tekst-w-htmlu)
+   + [def](#def-nazwa-)
+
+
+
 ## Podstawy
 
 Każdy tag jest w formie `<parametry: tekst lub kolejne tagi>` lub `<parametry>`, gdy tag nie posiada tekstu.
@@ -60,7 +76,7 @@ Poskutkuje wygenerowaniem
 >
 > [https://www.homestuck.com](https://www.homestuck.com)
 
-### id<tekst>
+### id&lt;tekst&gt;
 
 Parametr ten sprawi, że argument `tekst` zostanie na początku każdej nowej lini wewnątrz tagu. Argument `tekst` nie jest obowiązkowy. Przykład:
 
@@ -81,11 +97,11 @@ Poskutkuje wygenerowaniem
 >
 > JOHN: druga linijka
 
-### style<własności css>
+### style&lt;własności css&gt;
 
 Argument tego parametru zostanie umieszczony w naniesiony na tekst wewnątrz tagu.
 
-### quirk<nazwa lub index>
+### quirk&lt;nazwa lub index&gt;
 
 Parametr ten pozwala na wybranie quirku jaki zostanie naniesiony na tekst wewnątrz tagu. Jeżeli parametr nie posiada argumentu lub podany quirk nie istnieje, tekst pozostanie bez zmian. Przykład:
 
@@ -152,7 +168,7 @@ Poskutkuje wygenerowaniem:
 
 > ### To jest przykładowy tekst w htmlu
 
-### def<nazwa>
+### def&lt;nazwa&gt;
 
 Podobnie jak `html`, parametr `def` jest dość nietypowy. Jego wymaganym argumentem jest nazwa, pod którą ma być zarejestrowane nowe makro. Parametr ten nie może występować z pozostałymi parametrami.
 
