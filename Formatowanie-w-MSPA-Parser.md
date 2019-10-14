@@ -5,16 +5,15 @@ Strona ta ma za zadanie zademonstrowanie tagów oraz ich wykorzystania.
 [Formatowanie w MSPA-Parser](#formatowanie-w-mspa-parser)
  * [Podstawy](#podstawy)
  * [Parametry](#parametry)
-   + [img](#img-lt-link-gt-)
-   + [url](#url-lt-link-gt-)
-   + [id](#id-tekst-)
-   + [style](#style-w-asno-ci-css-)
-   + [quirk](#quirk-nazwa-lub-index-)
+   + [img](#imglink)
+   + [url](#urllink)
+   + [id](#idtekst)
+   + [style](#stylewłasności-css)
+   + [quirk](#quirknazwa-lub-index)
    + [Klasy](#klasy)
    + [Makra](#makra)
    + [html](#html)
-   + [To jest przykładowy tekst w htmlu](#to-jest-przyk-adowy-tekst-w-htmlu)
-   + [def](#def-nazwa-)
+   + [def](#defnazwa)
 
 
 
@@ -146,7 +145,7 @@ Pewne klasy mogą posiadać również wartość która działa tak samo jak `id`
 
 ### Makra
 
-[Definiowanie makr](#def)
+[Definiowanie makr](#defnazwa)
 
 Makra to obiekty, które przechowują parametry razem z ich argumentami.
 
